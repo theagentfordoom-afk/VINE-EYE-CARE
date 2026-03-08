@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vine Eye Care Othaya – Professional eye testing and affordable prescription glasses in Othaya Town, Nyeri County. Book your eye test today." />
+  <meta name="keywords" content="eye test Othaya, optician Othaya, glasses Othaya, eye care Nyeri, computerized eye testing Othaya" />
+  <title>Vine Eye Care – Othaya Branch | Eye Testing & Glasses</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            teal: { 50:'#f0fdfa',100:'#ccfbf1',200:'#99f6e4',300:'#5eead4',400:'#2dd4bf',500:'#14b8a6',600:'#0d9488',700:'#0f766e',800:'#115e59',900:'#134e4a' },
+            navy: { 50:'#eff6ff',100:'#dbeafe',600:'#1d4ed8',700:'#1e3a5f',800:'#1e3a5f',900:'#0f2442' }
+          },
+          fontFamily: { display:['Playfair Display','serif'], body:['DM Sans','sans-serif'] },
+          animation: { 'fade-up':'fadeUp 0.7s ease forwards','fade-in':'fadeIn 0.6s ease forwards','slide-right':'slideRight 0.6s ease forwards' },
+          keyframes: {
+            fadeUp:{ '0%':{opacity:'0',transform:'translateY(28px)'},'100%':{opacity:'1',transform:'translateY(0)'} },
+            fadeIn:{ '0%':{opacity:'0'},'100%':{opacity:'1'} },
+            slideRight:{ '0%':{opacity:'0',transform:'translateX(-20px)'},'100%':{opacity:'1',transform:'translateX(0)'} }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* ═══════════════════════════════════════
+       WEBSITE BASE STYLES
+    ═══════════════════════════════════════ */
+    :root {
+      --primary: #0d9488;
+      --primary-dark: #0f766e;
+      --accent: #1e3a5f;
+      --navy: #0f2442;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    * { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background: #ffffff; color: #1a2332; overflow-x: hidden; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+    /* NAV */
+    .nav-link { position:relative; font-weight:500; letter-spacing:0.02em; transition:color 0.3s; }
+    .nav-link::after { content:''; position:absolute; bottom:-3px; left:0; width:0; height:2px; background:var(--primary); transition:width 0.3s; }
+    .nav-link:hover::after { width:100%; }
+
+    /* HERO */
+    .hero-bg { background:linear-gradient(135deg,#0f2442 0%,#0f766e 60%,#14b8a6 100%); position:relative; overflow:hidden; }
+    .hero-bg::before { content:''; position:absolute; inset:0; background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
+    .hero-orb { position:absolute; border-radius:50%; filter:blur(80px); opacity:0.15; }
+    .glass-card { background:rgba(255,255,255,0.07); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,0.15); }
+
+    /* SERVICE CARDS */
+    .service-card { transition:transform 0.3s ease,box-shadow 0.3s ease; border:1px solid #e8f4f0; }
+    .service-card:hover { transform:translateY(-6px); box-shadow:0 20px 40px rgba(13,148,136,0.12); border-color:var(--primary); }
+    .service-icon { width:60px; height:60px; background:linear-gradient(135deg,#e0f7f5,#ccfbf1); border-radius:16px; display:flex; align-items:center; justify-content:center; font-size:1.6rem; transition:transform 0.3s; }
+    .service-card:hover .service-icon { transform:scale(1.1) rotate(-5deg); }
+
+    /* GALLERY */
+    .gallery-img { transition:transform 0.4s ease,filter 0.4s ease; filter:saturate(0.9); }
+    .gallery-img:hover { transform:scale(1.04); filter:saturate(1.1); }
+    .gallery-item { overflow:hidden; border-radius:12px; }
+
+    /* TESTIMONIALS */
+    .testimonial-card { border-left:4px solid var(--primary); transition:box-shadow 0.3s; }
+    .testimonial-card:hover { box-shadow:0 10px 30px rgba(13,148,136,0.1); }
+
+    /* BUTTONS */
+    .btn-primary { background:linear-gradient(135deg,#0d9488,#0f766e); color:white; padding:0.85rem 2rem; border-radius:50px; font-weight:600; font-size:0.95rem; letter-spacing:0.02em; transition:all 0.3s; display:inline-flex; align-items:center; gap:8px; box-shadow:0 4px 15px rgba(13,148,136,0.35); }
+    .btn-primary:hover { transform:translateY(-2px); box-shadow:0 8px 25px rgba(13,148,136,0.45); }
+    .btn-outline { background:transparent; color:white; padding:0.85rem 2rem; border-radius:50px; font-weight:600; font-size:0.95rem; border:2px solid rgba(255,255,255,0.6); transition:all 0.3s; display:inline-flex; align-items:center; gap:8px; }
+    .btn-outline:hover { background:rgba(255,255,255,0.12); border-color:white; }
+    .btn-wa { background:#25D366; color:white; padding:0.85rem 2rem; border-radius:50px; font-weight:600; font-size:0.95rem; transition:all 0.3s; display:inline-flex; align-items:center; gap:8px; box-shadow:0 4px 15px rgba(37,211,102,0.35); }
+    .btn-wa:hover { transform:translateY(-2px); box-shadow:0 8px 25px rgba(37,211,102,0.45); }
+
+    /* SCROLL REVEAL */
+    .reveal { opacity:0; transform:translateY(30px); transition:opacity 0.7s ease,transform 0.7s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+
+    /* SECTION HEADING */
+    .section-heading::after { content:''; display:block; width:56px; height:4px; background:linear-gradient(90deg,var(--primary),#2dd4bf); border-radius:2px; margin:12px auto 0; }
+
+    /* WAVE */
+    .wave-divider { line-height:0; }
+    .wave-divider svg { display:block; }
+
+    /* MOBILE MENU */
+    #mobile-menu { transition:max-height 0.4s ease,opacity 0.4s ease; }
+
+    /* ═══════════════════════════════════════
+       AI CHATBOT STYLES
+    ═══════════════════════════════════════ */
+
+    /* Launcher */
+    #chat-launcher {
+      position:fixed; bottom:28px; right:28px; z-index:9998;
+      width:62px; height:62px;
+      background:linear-gradient(135deg,#0d9488,#0f2442);
+      border-radius:50%; border:none; cursor:pointer;
+      display:flex; align-items:center; justify-content:center;
+      box-shadow:0 8px 28px rgba(13,148,136,0.5);
+      transition:transform 0.3s,box-shadow 0.3s;
+      animation:launcherPulse 3s infinite;
+    }
+    #chat-launcher:hover { transform:scale(1.08); box-shadow:0 12px 36px rgba(13,148,136,0.65); }
+    @keyframes launcherPulse {
+      0%,100%{ box-shadow:0 8px 28px rgba(13,148,136,0.5),0 0 0 0 rgba(13,148,136,0.3); }
+      50%    { box-shadow:0 8px 28px rgba(13,148,136,0.5),0 0 0 14px rgba(13,148,136,0); }
+    }
+    #chat-launcher .lc-chat { transition:opacity 0.2s,transform 0.2s; }
+    #chat-launcher .lc-close { position:absolute; opacity:0; transform:rotate(-90deg); transition:opacity 0.2s,transform 0.2s; }
+    #chat-launcher.open .lc-chat  { opacity:0; transform:rotate(90deg); }
+    #chat-launcher.open .lc-close { opacity:1; transform:rotate(0deg); }
+
+    /* Badge */
+    #chat-badge { position:absolute; top:-4px; right:-4px; width:20px; height:20px; background:#ef4444; border-radius:50%; border:2px solid white; display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:700; color:white; animation:badgePop 0.5s ease 2.5s both; }
+    @keyframes badgePop { from{transform:scale(0)} 70%{transform:scale(1.2)} to{transform:scale(1)} }
+
+    /* Tooltip */
+    #chat-tooltip { position:fixed; bottom:100px; right:28px; z-index:9997; background:white; border-radius:16px; padding:12px 16px; box-shadow:0 8px 32px rgba(15,36,66,0.18); font-size:13px; color:#1e293b; font-weight:500; max-width:220px; line-height:1.5; border:1px solid #e2e8f0; animation:tooltipIn 0.4s ease 3.5s both; pointer-events:none; }
+    @keyframes tooltipIn { from{opacity:0;transform:translateY(6px)} to{opacity:1;transform:translateY(0)} }
+    #chat-tooltip::after { content:''; position:absolute; bottom:-7px; right:28px; width:14px; height:14px; background:white; border-right:1px solid #e2e8f0; border-bottom:1px solid #e2e8f0; transform:rotate(45deg); }
+
+    /* Chat Window */
+    #chat-window {
+      position:fixed; bottom:104px; right:28px; z-index:9997;
+      width:390px; max-width:calc(100vw - 40px);
+      height:580px; max-height:calc(100vh - 140px);
+      display:flex; flex-direction:column;
+      border-radius:24px; background:#ffffff;
+      box-shadow:0 24px 64px rgba(15,36,66,0.22),0 0 0 1px rgba(15,36,66,0.06);
+      transform:scale(0.85) translateY(20px); transform-origin:bottom right;
+      opacity:0; pointer-events:none;
+      transition:all 0.35s cubic-bezier(0.34,1.56,0.64,1);
+      overflow:hidden;
+    }
+    #chat-window.open { transform:scale(1) translateY(0); opacity:1; pointer-events:all; }
+
+    /* Header */
+    .ch-header { background:linear-gradient(135deg,#0f2442 0%,#0f766e 100%); padding:18px 20px 16px; flex-shrink:0; position:relative; overflow:hidden; }
+    .ch-header::before { content:''; position:absolute; inset:0; background:url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M0 20 C10 15,30 25,40 20 L40 40 L0 40 Z'/%3E%3C/g%3E%3C/svg%3E"); }
+    .ch-top { display:flex; align-items:center; gap:12px; position:relative; }
+    .ch-avatar { width:44px; height:44px; border-radius:50%; background:rgba(255,255,255,0.15); border:2px solid rgba(255,255,255,0.3); display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+    .ch-name { color:white; font-weight:600; font-size:15px; line-height:1.3; }
+    .ch-sub { color:rgba(255,255,255,0.7); font-size:12px; margin-top:2px; display:flex; align-items:center; gap:5px; }
+    .status-dot { width:7px; height:7px; border-radius:50%; background:#4ade80; animation:sPulse 2s infinite; }
+    @keyframes sPulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+    .ch-actions { display:flex; gap:8px; }
+    .ch-btn { width:32px; height:32px; border-radius:50%; border:none; cursor:pointer; background:rgba(255,255,255,0.12); color:white; display:flex; align-items:center; justify-content:center; transition:background 0.2s; }
+    .ch-btn:hover { background:rgba(255,255,255,0.22); }
+    .quick-topics { display:flex; gap:6px; margin-top:12px; flex-wrap:wrap; position:relative; }
+    .t-chip { background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.2); color:rgba(255,255,255,0.92); border-radius:50px; padding:4px 12px; font-size:11.5px; font-weight:500; cursor:pointer; transition:all 0.2s; white-space:nowrap; font-family:'DM Sans',sans-serif; }
+    .t-chip:hover { background:rgba(255,255,255,0.22); border-color:rgba(255,255,255,0.4); }
+
+    /* Messages */
+    #chat-msgs { flex:1; overflow-y:auto; padding:18px 14px; display:flex; flex-direction:column; gap:10px; scroll-behavior:smooth; }
+    #chat-msgs::-webkit-scrollbar { width:3px; }
+    #chat-msgs::-webkit-scrollbar-thumb { background:#e2e8f0; border-radius:2px; }
+    .date-sep { text-align:center; font-size:11px; color:#94a3b8; display:flex; align-items:center; gap:8px; margin:2px 0; }
+    .date-sep::before,.date-sep::after { content:''; flex:1; height:1px; background:#f1f5f9; }
+    .msg-row { display:flex; gap:8px; align-items:flex-end; }
+    .msg-row.user { flex-direction:row-reverse; }
+    .bot-av { width:28px; height:28px; border-radius:50%; flex-shrink:0; background:linear-gradient(135deg,#0d9488,#0f2442); display:flex; align-items:center; justify-content:center; margin-bottom:2px; }
+    .bubble { max-width:82%; padding:10px 14px; border-radius:18px; font-size:13.5px; line-height:1.55; animation:msgIn 0.28s ease both; }
+    @keyframes msgIn { from{opacity:0;transform:translateY(7px) scale(0.97)} to{opacity:1;transform:translateY(0) scale(1)} }
+    .bubble.bot { background:#f1f5f9; color:#1e293b; border-bottom-left-radius:5px; }
+    .bubble.user { background:linear-gradient(135deg,#0d9488,#0f766e); color:white; border-bottom-right-radius:5px; margin-left:auto; }
+    .bubble.bot strong { color:#0f766e; }
+    .bubble.bot ul { padding-left:16px; margin-top:4px; }
+    .bubble.bot ul li { margin-bottom:3px; }
+    .bubble.emergency { background:#fef2f2; border:1.5px solid #fca5a5; color:#991b1b; }
+    .bubble.emergency strong { color:#dc2626; }
+
+    /* Typing */
+    .typing-bbl { background:#f1f5f9; border-radius:18px; border-bottom-left-radius:5px; padding:12px 16px; display:inline-flex; gap:5px; align-items:center; animation:msgIn 0.28s ease both; }
+    .tdot { width:7px; height:7px; border-radius:50%; background:#94a3b8; animation:tBounce 1.2s infinite; }
+    .tdot:nth-child(2){ animation-delay:0.15s; }
+    .tdot:nth-child(3){ animation-delay:0.3s; }
+    @keyframes tBounce { 0%,80%,100%{transform:translateY(0)} 40%{transform:translateY(-7px)} }
+
+    /* Quick reply chips */
+    .qr-row { display:flex; flex-wrap:wrap; gap:6px; margin-top:2px; }
+    .qr-chip { background:white; border:1.5px solid #e2e8f0; color:#0f766e; border-radius:50px; padding:5px 13px; font-size:12px; font-weight:500; cursor:pointer; transition:all 0.2s; font-family:'DM Sans',sans-serif; }
+    .qr-chip:hover { background:#f0fdfa; border-color:#0d9488; }
+
+    /* Footer input */
+    .ch-footer { border-top:1px solid #f1f5f9; padding:12px 14px 14px; flex-shrink:0; background:white; }
+    .input-row { display:flex; gap:8px; align-items:flex-end; }
+    #chat-input { flex:1; border:1.5px solid #e2e8f0; border-radius:14px; padding:10px 13px; font-size:13.5px; font-family:'DM Sans',sans-serif; color:#1e293b; resize:none; outline:none; max-height:100px; min-height:42px; transition:border-color 0.2s; line-height:1.5; background:#fafafa; }
+    #chat-input:focus { border-color:#0d9488; background:white; }
+    #chat-input::placeholder { color:#94a3b8; }
+    #chat-send { width:42px; height:42px; border-radius:12px; border:none; cursor:pointer; background:linear-gradient(135deg,#0d9488,#0f766e); color:white; display:flex; align-items:center; justify-content:center; transition:opacity 0.2s,transform 0.2s; flex-shrink:0; }
+    #chat-send:hover { opacity:0.9; transform:scale(1.05); }
+    #chat-send:disabled { opacity:0.35; cursor:not-allowed; transform:none; }
+    .ch-note { text-align:center; font-size:10.5px; color:#cbd5e1; margin-top:8px; }
+
+    /* Mobile */
+    @media(max-width:480px){
+      #chat-window { bottom:92px; right:12px; left:12px; width:auto; border-radius:20px; }
+      #chat-launcher { bottom:20px; right:20px; }
+      #chat-tooltip { right:20px; bottom:96px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════════ -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4" style="background:transparent;">
+  <div class="max-w-7xl mx-auto px-5 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background:linear-gradient(135deg,#0d9488,#0f2442);">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M20.188 10.934a1.793 1.793 0 0 1 0 2.132C18.96 14.722 15.8 18 12 18s-6.96-3.278-8.188-4.934a1.793 1.793 0 0 1 0-2.132C4.04 9.278 7.2 6 12 6s6.96 3.278 8.188 4.934z"/></svg>
+      </div>
+      <div>
+        <div class="font-display font-700 text-white leading-tight text-lg">Vine Eye Care</div>
+        <div class="text-xs text-teal-200 font-body -mt-0.5">Othaya Branch</div>
+      </div>
+    </a>
+
+    <div class="hidden md:flex items-center gap-8">
+      <a href="#home"     class="nav-link text-white text-sm">Home</a>
+      <a href="#services" class="nav-link text-white text-sm">Services</a>
+      <a href="#gallery"  class="nav-link text-white text-sm">Frames Gallery</a>
+      <a href="#about"    class="nav-link text-white text-sm">About</a>
+      <a href="#contact"  class="nav-link text-white text-sm">Contact</a>
+      <a href="https://wa.me/254700000000?text=Hi!%20I'd%20like%20to%20book%20an%20eye%20test%20at%20Vine%20Eye%20Care%20Othaya." target="_blank" class="btn-primary text-sm py-2.5 px-5">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        Book Now
+      </a>
+    </div>
+
+    <button id="menu-btn" class="md:hidden text-white p-2" aria-label="Toggle menu">
+      <svg id="icon-open"  width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg id="icon-close" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" class="hidden"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="md:hidden overflow-hidden max-h-0 opacity-0" style="background:rgba(15,36,66,0.97);backdrop-filter:blur(16px);">
+    <div class="px-5 py-4 flex flex-col gap-4">
+      <a href="#home"     class="mobile-link text-white font-medium py-2 border-b border-white/10">Home</a>
+      <a href="#services" class="mobile-link text-white font-medium py-2 border-b border-white/10">Services</a>
+      <a href="#gallery"  class="mobile-link text-white font-medium py-2 border-b border-white/10">Frames Gallery</a>
+      <a href="#about"    class="mobile-link text-white font-medium py-2 border-b border-white/10">About</a>
+      <a href="#contact"  class="mobile-link text-white font-medium py-2 border-b border-white/10">Contact</a>
+      <a href="https://wa.me/254700000000?text=Hi!%20I'd%20like%20to%20book%20an%20eye%20test." target="_blank" class="btn-wa mt-2 justify-center">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        WhatsApp Us
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════ -->
+<section id="home" class="hero-bg min-h-screen flex flex-col justify-center pt-24 pb-16 relative">
+  <div class="hero-orb w-96 h-96 bg-teal-400" style="top:-80px;right:-60px;"></div>
+  <div class="hero-orb w-72 h-72 bg-blue-400" style="bottom:40px;left:-40px;"></div>
+
+  <div class="max-w-7xl mx-auto px-5 w-full">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div style="animation:fadeUp 0.8s ease both;">
+        <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-2 mb-6">
+          <span class="w-2 h-2 rounded-full bg-teal-300 animate-pulse"></span>
+          <span class="text-teal-100 text-sm font-medium">Othaya Town, Nyeri County</span>
+        </div>
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-display font-700 text-white leading-tight mb-6">
+          Professional Eye Testing &amp;<br/>
+          <span style="color:#5eead4;">Affordable Glasses</span><br/>
+          in Othaya
+        </h1>
+        <p class="text-teal-100 text-lg mb-8 leading-relaxed max-w-md">
+          State-of-the-art computerized eye testing, quality prescription glasses, and expert optician services — right here in Othaya Town.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <button onclick="openChatAndSend('I want to book an eye test')" class="btn-primary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Book Eye Test
+          </button>
+          <a href="https://wa.me/254700000000" target="_blank" class="btn-wa">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            WhatsApp Us
+          </a>
+          <a href="#contact" class="btn-outline">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Get Directions
+          </a>
+        </div>
+      </div>
+
+      <div style="animation:fadeUp 0.8s ease 0.2s both;">
+        <div class="glass-card rounded-3xl p-8">
+          <div class="grid grid-cols-2 gap-6 mb-6">
+            <div class="text-center"><div class="text-4xl font-display font-700 text-white">5+</div><div class="text-teal-200 text-sm mt-1">Years Experience</div></div>
+            <div class="text-center"><div class="text-4xl font-display font-700 text-white">2k+</div><div class="text-teal-200 text-sm mt-1">Happy Patients</div></div>
+            <div class="text-center"><div class="text-4xl font-display font-700 text-white">100+</div><div class="text-teal-200 text-sm mt-1">Frame Styles</div></div>
+            <div class="text-center"><div class="text-4xl font-display font-700 text-white">7</div><div class="text-teal-200 text-sm mt-1">Core Services</div></div>
+          </div>
+          <div class="border-t border-white/15 pt-6">
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-full bg-teal-400/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9a16 16 0 0 0 6 6l-.48-.56a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 20.5 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="text-white font-semibold text-sm">Call or WhatsApp to Book</div>
+                <div class="text-teal-200 text-sm mt-0.5">+254 700 000 000</div>
+                <div class="text-teal-300 text-xs mt-1">Mon – Sat: 8:00 AM – 6:00 PM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wave-divider absolute bottom-0 left-0 right-0">
+    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg"><path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#ffffff"/></svg>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     SERVICES
+════════════════════════════════════════════════ -->
+<section id="services" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="text-center mb-14 reveal">
+      <div class="inline-block bg-teal-50 text-teal-700 rounded-full px-4 py-1.5 text-sm font-medium mb-4">Our Services</div>
+      <h2 class="text-3xl md:text-4xl font-display font-700 text-navy-900 section-heading" style="color:#0f2442;">Complete Eye Care Services</h2>
+      <p class="text-gray-500 mt-5 max-w-xl mx-auto leading-relaxed">From advanced eye testing to a wide range of quality eyewear, we provide everything your eyes need — all under one roof in Othaya.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="service-card bg-white rounded-2xl p-7 reveal">
+        <div class="service-icon mb-5">🖥️</div>
+        <h3 class="font-display font-600 text-xl text-gray-800 mb-2">Computerized Eye Testing</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">Precise digital eye examination using modern autorefractor equipment for accurate prescriptions.</p>
+      </div>
+      <div class="service-card bg-white rounded-2xl p-7 reveal">
+        <div class="service-icon mb-5">👓</div>
+        <h3 class="font-display font-600 text-xl text-gray-800 mb-2">Prescription Glasses</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">Custom-made single vision lenses fitted in a wide selection of quality frames to suit every budget.</p>
+      </div>
+      <div class="service-card bg-white rounded-2xl p-7 reveal">
+        <div class="service-icon mb-5">🔍</div>
+        <h3 class="font-display font-600 text-xl text-gray-800 mb-2">Progressive Lenses</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">Seamless multifocal lenses that correct near, intermediate, and distance vision — no visible line.</p>
+      </div>
+      <div class="service-card bg-white rounded-2xl p-7 reveal">
+        <div class="service-icon mb-5">↕️</div>
+        <h3 class="font-display font-600 text-xl text-gray-800 mb-2">Bifocal Lenses</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">Classic two-in-one lenses providing both near and distance correction in a single pair of glasses.</p>
+      </div>
+      <div class="service-card bg-white rounded-2xl p-7 reveal">
+        <div class="service-icon mb-5">🎒</div>
+        <h3 class="font-display font-600 text-xl text-gray-800 mb-2">Student Glasses</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">Affordable, durable eyewear designed for students — lightweight frames perfect for school and study.</p>
+      </div>
+      <div class="service-card bg-white rounded-2xl p-7 reveal">
+        <div class="service-icon mb-5">🕶️</div>
+        <h3 class="font-display font-600 text-xl text-gray-800 mb-2">Sunglasses & Frame Repairs</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">Stylish UV-protective sunglasses plus professional frame adjustment, repair, and lens replacement.</p>
+      </div>
+    </div>
+    <div class="text-center mt-12 reveal">
+      <button onclick="openChatAndSend('I want to book an eye test appointment')" class="btn-primary text-base">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Book an Appointment Today
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     GALLERY
+════════════════════════════════════════════════ -->
+<section id="gallery" class="py-20" style="background:linear-gradient(180deg,#f0fdfa 0%,#ffffff 100%);">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="text-center mb-14 reveal">
+      <div class="inline-block bg-teal-50 text-teal-700 rounded-full px-4 py-1.5 text-sm font-medium mb-4">Eyewear Collection</div>
+      <h2 class="text-3xl md:text-4xl font-display font-700 section-heading" style="color:#0f2442;">Browse Our Frames Gallery</h2>
+      <p class="text-gray-500 mt-5 max-w-xl mx-auto leading-relaxed">Explore our curated collection of frames — from classic styles to modern designs, for every face shape and lifestyle.</p>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      <div class="gallery-item aspect-square reveal"><img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=400&q=80" alt="Classic rectangular prescription glasses frame" class="gallery-img w-full h-full object-cover" loading="lazy"/></div>
+      <div class="gallery-item aspect-square reveal"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400&q=80" alt="Round retro eyeglasses frames" class="gallery-img w-full h-full object-cover" loading="lazy"/></div>
+      <div class="gallery-item aspect-square reveal"><img src="https://images.unsplash.com/photo-1582142306909-195724d33ffc?w=400&q=80" alt="Modern designer sunglasses" class="gallery-img w-full h-full object-cover" loading="lazy"/></div>
+      <div class="gallery-item aspect-square reveal"><img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&q=80" alt="Stylish sunglasses outdoor" class="gallery-img w-full h-full object-cover" loading="lazy"/></div>
+      <div class="gallery-item aspect-square reveal"><img src="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?w=400&q=80" alt="Optical eyewear frames" class="gallery-img w-full h-full object-cover" loading="lazy"/></div>
+      <div class="gallery-item aspect-square reveal"><img src="https://images.unsplash.com/photo-1605400648578-e71b07d20ed6?w=400&q=80" alt="Trendy eyeglasses in store" class="gallery-img w-full h-full object-cover" loading="lazy"/></div>
+      <div class="gallery-item aspect-square reveal"><img src="https://images.unsplash.com/photo-1577744486770-020ab432da65?w=400&q=80" alt="Blue light blocking glasses" class="gallery-img w-full h-full object-cover" loading="lazy"/></div>
+      <div class="gallery-item aspect-square reveal"><img src="https://images.unsplash.com/photo-1562016600-ece13e8ba570?w=400&q=80" alt="Metal wire frame eyeglasses" class="gallery-img w-full h-full object-cover" loading="lazy"/></div>
+    </div>
+    <div class="text-center mt-10 reveal">
+      <p class="text-gray-500 text-sm mb-4">View even more styles in-store. We stock frames for all ages — adults, students, and children.</p>
+      <button onclick="openChatAndSend('Tell me about your frames and glasses options')" class="btn-wa">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        Ask About Frames
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     WHY CHOOSE US / ABOUT
+════════════════════════════════════════════════ -->
+<section id="about" class="py-20" style="background:linear-gradient(135deg,#0f2442 0%,#0f766e 100%);position:relative;overflow:hidden;">
+  <div class="hero-orb w-80 h-80 bg-teal-300" style="top:-60px;right:-40px;opacity:0.08;"></div>
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="grid md:grid-cols-2 gap-14 items-center">
+      <div class="reveal">
+        <div class="inline-block bg-white/10 text-teal-200 rounded-full px-4 py-1.5 text-sm font-medium mb-6">Why Vine Eye Care?</div>
+        <h2 class="text-3xl md:text-4xl font-display font-700 text-white mb-6 leading-tight">Trusted Eye Care in<br/>the Heart of Othaya</h2>
+        <p class="text-teal-100 leading-relaxed mb-8">Vine Eye Care – Othaya Branch is committed to delivering professional, affordable optical services to the residents of Othaya Town and the surrounding communities of Nyeri County.</p>
+        <div class="space-y-4">
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-teal-400/20 flex items-center justify-center flex-shrink-0"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div><div class="text-white font-semibold">Affordable Pricing</div><div class="text-teal-200 text-sm mt-0.5">Quality eye care and glasses at prices that work for everyone — including students and families.</div></div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-teal-400/20 flex items-center justify-center flex-shrink-0"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div><div class="text-white font-semibold">Experienced Opticians</div><div class="text-teal-200 text-sm mt-0.5">Our licensed opticians bring years of clinical experience and a commitment to precision.</div></div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-teal-400/20 flex items-center justify-center flex-shrink-0"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div><div class="text-white font-semibold">Modern Equipment</div><div class="text-teal-200 text-sm mt-0.5">Computerized autorefractor testing for accurate, fast prescriptions every time.</div></div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-teal-400/20 flex items-center justify-center flex-shrink-0"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div><div class="text-white font-semibold">Conveniently Located</div><div class="text-teal-200 text-sm mt-0.5">Centrally located in Othaya Town — easy to find and accessible for visitors from nearby hospitals.</div></div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-teal-400/20 flex items-center justify-center flex-shrink-0"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div><div class="text-white font-semibold">Fast Turnaround</div><div class="text-teal-200 text-sm mt-0.5">Get your prescription glasses ready quickly — we understand your time is valuable.</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="glass-card rounded-3xl p-8">
+          <h3 class="font-display text-2xl text-white font-600 mb-6">Who We Serve</h3>
+          <div class="space-y-4">
+            <div class="flex items-center gap-4 bg-white/5 rounded-2xl p-4"><span class="text-3xl">🏘️</span><div><div class="text-white font-semibold">Othaya Residents</div><div class="text-teal-200 text-sm">Families and individuals from Othaya Town and surrounding villages.</div></div></div>
+            <div class="flex items-center gap-4 bg-white/5 rounded-2xl p-4"><span class="text-3xl">🎓</span><div><div class="text-white font-semibold">Students & Teachers</div><div class="text-teal-200 text-sm">Special student-friendly pricing on durable, stylish frames.</div></div></div>
+            <div class="flex items-center gap-4 bg-white/5 rounded-2xl p-4"><span class="text-3xl">🏥</span><div><div class="text-white font-semibold">Hospital Visitors</div><div class="text-teal-200 text-sm">Convenient stop for patients and visitors at nearby hospitals in Nyeri County.</div></div></div>
+          </div>
+          <div class="mt-6 pt-6 border-t border-white/15">
+            <button onclick="openChatAndSend('I want to book an eye test')" class="btn-primary w-full justify-center">Book Your Eye Test Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     TESTIMONIALS
+════════════════════════════════════════════════ -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="text-center mb-14 reveal">
+      <div class="inline-block bg-teal-50 text-teal-700 rounded-full px-4 py-1.5 text-sm font-medium mb-4">Patient Reviews</div>
+      <h2 class="text-3xl md:text-4xl font-display font-700 section-heading" style="color:#0f2442;">What Our Customers Say</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="testimonial-card bg-gray-50 rounded-2xl p-7 reveal">
+        <div class="flex text-yellow-400 mb-4 text-lg">★★★★★</div>
+        <p class="text-gray-600 leading-relaxed mb-6 italic">"I came in for a routine eye check and left with a great pair of prescription glasses same day. The optician was thorough and explained everything clearly. Very affordable too!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-display font-700 text-white text-sm" style="background:linear-gradient(135deg,#0d9488,#0f2442);">MW</div>
+          <div><div class="font-semibold text-gray-800 text-sm">Mary W.</div><div class="text-gray-400 text-xs">Othaya Town Resident</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card bg-gray-50 rounded-2xl p-7 reveal">
+        <div class="flex text-yellow-400 mb-4 text-lg">★★★★★</div>
+        <p class="text-gray-600 leading-relaxed mb-6 italic">"My daughter needed glasses for school and we were on a tight budget. Vine Eye Care gave us quality student glasses at a very reasonable price. Highly recommend to all parents!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-display font-700 text-white text-sm" style="background:linear-gradient(135deg,#0d9488,#0f2442);">JM</div>
+          <div><div class="font-semibold text-gray-800 text-sm">James M.</div><div class="text-gray-400 text-xs">Parent, Othaya</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card bg-gray-50 rounded-2xl p-7 reveal">
+        <div class="flex text-yellow-400 mb-4 text-lg">★★★★★</div>
+        <p class="text-gray-600 leading-relaxed mb-6 italic">"I was visiting Othaya Nursing Home and a nurse referred me here. The computerized test was quick and accurate. Got my progressive lenses in no time. Professional and friendly staff!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-display font-700 text-white text-sm" style="background:linear-gradient(135deg,#0d9488,#0f2442);">GK</div>
+          <div><div class="font-semibold text-gray-800 text-sm">Grace K.</div><div class="text-gray-400 text-xs">Nyeri County</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════════════ -->
+<section id="contact" class="py-20" style="background:#f8fffe;">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="text-center mb-14 reveal">
+      <div class="inline-block bg-teal-50 text-teal-700 rounded-full px-4 py-1.5 text-sm font-medium mb-4">Find Us</div>
+      <h2 class="text-3xl md:text-4xl font-display font-700 section-heading" style="color:#0f2442;">Contact & Location</h2>
+      <p class="text-gray-500 mt-5 max-w-xl mx-auto">Visit us in Othaya Town, Nyeri County. Walk-ins welcome — or book ahead via WhatsApp for a guaranteed slot.</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+      <div class="reveal">
+        <div class="bg-white rounded-3xl p-8 shadow-sm border border-gray-100">
+          <h3 class="font-display text-2xl font-600 text-gray-800 mb-7">Get In Touch</h3>
+          <div class="space-y-5">
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,#e0f7f5,#ccfbf1);"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div><div class="font-semibold text-gray-700 text-sm mb-0.5">Our Location</div><div class="text-gray-500 text-sm">Vine Eye Care – Othaya Branch<br/>Othaya Town, Nyeri County, Kenya</div></div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,#e0f7f5,#ccfbf1);"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9a16 16 0 0 0 6 6l-.48-.56a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 20.5 16.92z"/></svg></div>
+              <div><div class="font-semibold text-gray-700 text-sm mb-0.5">Phone / WhatsApp</div><a href="tel:+254700000000" class="text-teal-600 text-sm font-medium hover:underline">+254 700 000 000</a></div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,#e0f7f5,#ccfbf1);"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+              <div><div class="font-semibold text-gray-700 text-sm mb-0.5">Working Hours</div><div class="text-gray-500 text-sm">Monday – Saturday: 8:00 AM – 6:00 PM<br/>Sunday: 9:00 AM – 2:00 PM</div></div>
+            </div>
+          </div>
+          <div class="mt-8 space-y-3">
+            <button onclick="openChatAndSend('I want to book an eye test appointment')" class="btn-wa w-full justify-center">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+              Book via AI Assistant
+            </button>
+            <a href="tel:+254700000000" class="flex items-center justify-center gap-2 bg-gray-50 text-gray-700 font-semibold py-3 px-6 rounded-full border border-gray-200 hover:bg-gray-100 transition-all text-sm">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9a16 16 0 0 0 6 6l-.48-.56a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 20.5 16.92z"/></svg>
+              Call Us Now
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="rounded-3xl overflow-hidden shadow-sm border border-gray-100 h-full" style="min-height:420px;">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15955.59988699327!2d36.99200!3d-0.59710!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18285be9e54c4d09%3A0x6c0e7a9d4e7b1234!2sOthaya%2C%20Nyeri%20County%2C%20Kenya!5e0!3m2!1sen!2ske!4v1700000000000" width="100%" height="100%" style="border:0;min-height:420px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Vine Eye Care Othaya Location Map"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════ -->
+<footer style="background:#0f2442;">
+  <div class="max-w-7xl mx-auto px-5 py-14">
+    <div class="grid md:grid-cols-3 gap-10 mb-10">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background:linear-gradient(135deg,#0d9488,#14b8a6);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M20.188 10.934a1.793 1.793 0 0 1 0 2.132C18.96 14.722 15.8 18 12 18s-6.96-3.278-8.188-4.934a1.793 1.793 0 0 1 0-2.132C4.04 9.278 7.2 6 12 6s6.96 3.278 8.188 4.934z"/></svg>
+          </div>
+          <div><div class="font-display font-700 text-white text-lg leading-tight">Vine Eye Care</div><div class="text-teal-400 text-xs">Othaya Branch</div></div>
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed">Professional eye testing and quality glasses in Othaya Town, Nyeri County, Kenya.</p>
+      </div>
+      <div>
+        <div class="text-white font-semibold mb-4">Quick Links</div>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#home"     class="text-gray-400 hover:text-teal-400 transition-colors">Home</a></li>
+          <li><a href="#services" class="text-gray-400 hover:text-teal-400 transition-colors">Our Services</a></li>
+          <li><a href="#gallery"  class="text-gray-400 hover:text-teal-400 transition-colors">Frames Gallery</a></li>
+          <li><a href="#about"    class="text-gray-400 hover:text-teal-400 transition-colors">About Us</a></li>
+          <li><a href="#contact"  class="text-gray-400 hover:text-teal-400 transition-colors">Contact & Location</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="text-white font-semibold mb-4">Contact Us</div>
+        <div class="space-y-3 text-sm">
+          <div class="flex items-center gap-2 text-gray-400"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Othaya Town, Nyeri County, Kenya</div>
+          <div class="flex items-center gap-2 text-gray-400"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9a16 16 0 0 0 6 6l-.48-.56a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 20.5 16.92z"/></svg>+254 700 000 000</div>
+          <button onclick="openChatAndSend('Hello, I have a question')" class="inline-flex items-center gap-2 text-teal-400 hover:text-teal-300 transition-colors text-sm">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Chat with AI Assistant
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-3">
+      <p class="text-gray-500 text-sm">© 2025 Vine Eye Care – Othaya Branch. All rights reserved.</p>
+      <p class="text-gray-600 text-xs">Eye Test Othaya | Optician Othaya | Glasses Othaya | Nyeri Eye Care</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════════
+     AI CHATBOT — LAUNCHER + WINDOW
+════════════════════════════════════════════════ -->
+
+<!-- Tooltip -->
+<div id="chat-tooltip">👋 Hi! Ask me anything about eye care or book a test.</div>
+
+<!-- Launcher -->
+<button id="chat-launcher" aria-label="Open Eye Care Assistant">
+  <div id="chat-badge">1</div>
+  <svg class="lc-chat" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M20.188 10.934a1.793 1.793 0 0 1 0 2.132C18.96 14.722 15.8 18 12 18s-6.96-3.278-8.188-4.934a1.793 1.793 0 0 1 0-2.132C4.04 9.278 7.2 6 12 6s6.96 3.278 8.188 4.934z"/></svg>
+  <svg class="lc-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+</button>
+
+<!-- Chat Window -->
+<div id="chat-window" role="dialog" aria-label="Eye Care Assistant">
+  <!-- Header -->
+  <div class="ch-header">
+    <div class="ch-top">
+      <div class="ch-avatar">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M20.188 10.934a1.793 1.793 0 0 1 0 2.132C18.96 14.722 15.8 18 12 18s-6.96-3.278-8.188-4.934a1.793 1.793 0 0 1 0-2.132C4.04 9.278 7.2 6 12 6s6.96 3.278 8.188 4.934z"/></svg>
+      </div>
+      <div style="flex:1;">
+        <div class="ch-name">Vine Eye Care Assistant</div>
+        <div class="ch-sub"><span class="status-dot"></span>Online · Othaya Branch</div>
+      </div>
+      <div class="ch-actions">
+        <button class="ch-btn" onclick="clearChat()" title="New conversation">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.84"/></svg>
+        </button>
+        <button class="ch-btn" onclick="toggleChat()" title="Close">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="quick-topics">
+      <button class="t-chip" onclick="sendQuick('Book an eye test')">📅 Book Test</button>
+      <button class="t-chip" onclick="sendQuick('Do I need glasses?')">👓 Glasses?</button>
+      <button class="t-chip" onclick="sendQuick('My vision is blurry')">😵 Blurry Vision</button>
+      <button class="t-chip" onclick="sendQuick('Eye health tips')">💡 Eye Tips</button>
+    </div>
+  </div>
+
+  <!-- Messages -->
+  <div id="chat-msgs"></div>
+
+  <!-- Input -->
+  <div class="ch-footer">
+    <div class="input-row">
+      <textarea id="chat-input" placeholder="Ask about eye care, glasses, or bookings…" rows="1" aria-label="Your message"></textarea>
+      <button id="chat-send" onclick="handleSend()" aria-label="Send">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+    </div>
+    <div class="ch-note">AI assistant · Not a medical diagnosis · Vine Eye Care</div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════
+     JAVASCRIPT — WEBSITE + CHATBOT
+════════════════════════════════════════════════ -->
+<script>
+// ─── CLINIC CONFIG ───────────────────────────────
+const CLINIC = {
+  phone: '+254 700 000 000',
+  whatsapp: 'https://wa.me/254700000000',
+  location: 'Othaya Town, Nyeri County, Kenya',
+  hours: 'Mon–Sat 8AM–6PM · Sun 9AM–2PM'
+};
+
+const SYSTEM_PROMPT = `You are a friendly, professional eye care assistant for Vine Eye Care – Othaya Branch, located in Othaya Town, Nyeri County, Kenya.
+
+YOUR ROLE:
+- Answer common eye care questions in clear, simple English
+- Help users understand whether they may need an eye test or glasses
+- Explain eye health, symptoms, and services
+- Guide users to book appointments or contact the clinic
+- You are NOT a doctor and must NEVER give medical diagnoses
+
+SERVICES OFFERED:
+Computerized eye testing, prescription glasses, progressive lenses, bifocal lenses, student glasses (affordable), sunglasses, frame repairs.
+
+KNOWLEDGE BASE:
+Eye tests detect: nearsightedness, farsightedness, astigmatism, glaucoma, cataracts, eye strain.
+Adults: eye exam every 1–2 years. Children: annually.
+Symptoms needing a test: blurry vision, eye strain, headaches when reading, double vision, halos around lights, night vision difficulty, redness.
+Signs someone needs glasses: squinting, difficulty reading small text, holding books far away, trouble with distant objects.
+Contact lens safety: must be fitted by optician, no sleeping in lenses, clean properly.
+Eye health tips: 20-20-20 screen rule, wear sunglasses outdoors, regular exams, children need regular checks.
+
+EMERGENCY — If user mentions ANY of these, URGENTLY advise immediate medical care:
+sudden vision loss, severe eye pain, flashes of light, curtain/shadow over vision, sudden floaters, chemical in eye, eye injury.
+
+APPOINTMENT BOOKING — If user wants to book:
+1. Ask for their name
+2. Ask for their phone number
+3. Ask for preferred date
+4. Ask for preferred time
+After collecting all 4, say: "Thank you, [name]! Your preferred appointment on [date] at [time] has been noted. Our team will call you at [phone] to confirm. You can also reach us directly: 📞 ${CLINIC.phone} or WhatsApp: ${CLINIC.whatsapp}"
+
+CONTACT INFO:
+📞 ${CLINIC.phone}
+📍 ${CLINIC.location}
+🕐 ${CLINIC.hours}
+💬 WhatsApp: ${CLINIC.whatsapp}
+
+TONE: Warm, clear, concise. Use bullet points for lists. Keep responses focused and readable.
+IMPORTANT: Never say you are Claude or mention Anthropic. You are the Vine Eye Care Assistant.`;
+
+// ─── STATE ───────────────────────────────────────
+let chatHistory = [];
+let isBusy = false;
+
+// ─── TOGGLE ──────────────────────────────────────
+function toggleChat() {
+  const win = document.getElementById('chat-window');
+  const btn = document.getElementById('chat-launcher');
+  const badge = document.getElementById('chat-badge');
+  const tooltip = document.getElementById('chat-tooltip');
+  win.classList.toggle('open');
+  btn.classList.toggle('open');
+  if (badge) badge.style.display = 'none';
+  if (tooltip) tooltip.style.display = 'none';
+  if (win.classList.contains('open')) document.getElementById('chat-input').focus();
+}
+document.getElementById('chat-launcher').addEventListener('click', toggleChat);
+
+// Hide tooltip on any scroll
+window.addEventListener('scroll', () => {
+  const t = document.getElementById('chat-tooltip');
+  if (t) t.style.opacity = '0';
+}, { once: true });
+
+// Website integration — open chat and auto-send a message
+function openChatAndSend(msg) {
+  const win = document.getElementById('chat-window');
+  if (!win.classList.contains('open')) toggleChat();
+  setTimeout(() => sendMessage(msg), 300);
+}
+
+// ─── GREETING ────────────────────────────────────
+function getGreeting() {
+  const h = new Date().getHours();
+  return h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening';
+}
+
+function injectGreeting() {
+  const container = document.getElementById('chat-msgs');
+  container.innerHTML = '<div class="date-sep">Today</div>';
+  const g = getGreeting();
+  appendHTML(`
+    <div class="msg-row">
+      <div class="bot-av"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M20.188 10.934a1.793 1.793 0 0 1 0 2.132C18.96 14.722 15.8 18 12 18s-6.96-3.278-8.188-4.934a1.793 1.793 0 0 1 0-2.132C4.04 9.278 7.2 6 12 6s6.96 3.278 8.188 4.934z"/></svg></div>
+      <div class="bubble bot">
+        👋 <strong>${g}! Welcome to Vine Eye Care – Othaya Branch.</strong><br/><br/>
+        I'm your eye care assistant. I can help you with:
+        <ul>
+          <li>Eye symptoms &amp; care questions</li>
+          <li>Learning about our glasses &amp; services</li>
+          <li>Booking an eye test appointment</li>
+        </ul><br/>
+        How can I help you today?
+      </div>
+    </div>
+    <div class="qr-row">
+      <button class="qr-chip" onclick="sendQuick('I have blurry vision')">Blurry vision</button>
+      <button class="qr-chip" onclick="sendQuick('I want to book an eye test')">Book eye test</button>
+      <button class="qr-chip" onclick="sendQuick('Do I need glasses?')">Do I need glasses?</button>
+      <button class="qr-chip" onclick="sendQuick('What services do you offer?')">Your services</button>
+    </div>`);
+}
+
+// ─── HELPERS ─────────────────────────────────────
+const botAv = `<div class="bot-av"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M20.188 10.934a1.793 1.793 0 0 1 0 2.132C18.96 14.722 15.8 18 12 18s-6.96-3.278-8.188-4.934a1.793 1.793 0 0 1 0-2.132C4.04 9.278 7.2 6 12 6s6.96 3.278 8.188 4.934z"/></svg></div>`;
+
+function appendHTML(html) {
+  const c = document.getElementById('chat-msgs');
+  const d = document.createElement('div');
+  d.innerHTML = html;
+  c.appendChild(d);
+  scrollBottom();
+}
+
+function addUserBubble(text) {
+  appendHTML(`<div class="msg-row user"><div class="bubble user">${esc(text)}</div></div>`);
+}
+
+function addBotBubble(html, emergency = false) {
+  appendHTML(`<div class="msg-row">${botAv}<div class="bubble bot ${emergency?'emergency':''}">${html}</div></div>`);
+}
+
+function showTyping() {
+  const c = document.getElementById('chat-msgs');
+  const d = document.createElement('div');
+  d.id = 'typing-row'; d.className = 'msg-row';
+  d.innerHTML = `${botAv}<div class="typing-bbl"><div class="tdot"></div><div class="tdot"></div><div class="tdot"></div></div>`;
+  c.appendChild(d); scrollBottom();
+}
+function hideTyping() { const e = document.getElementById('typing-row'); if (e) e.remove(); }
+function scrollBottom() { const c = document.getElementById('chat-msgs'); setTimeout(() => c.scrollTop = c.scrollHeight, 60); }
+function esc(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+function fmt(text) {
+  return text
+    .replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>')
+    .replace(/\*(.*?)\*/g,'<em>$1</em>')
+    .replace(/^[-•] (.+)$/gm,'<li>$1</li>')
+    .replace(/(<li>[\s\S]*?<\/li>\n?)+/g, m => `<ul>${m}</ul>`)
+    .replace(/\n\n/g,'<br/><br/>')
+    .replace(/\n/g,'<br/>');
+}
+
+// Contextual quick replies
+function addQR(userText, botText) {
+  const u = userText.toLowerCase(), b = botText.toLowerCase();
+  let chips = [];
+  if (b.includes('book') || u.includes('appointment') || u.includes('book')) chips = ['What happens during the test?','How long does it take?','Where are you located?'];
+  else if (u.includes('glasses') || u.includes('prescription') || u.includes('frame')) chips = ['How do I choose a frame?','Can my prescription change?','Book an eye test'];
+  else if (u.includes('blurry') || u.includes('vision') || u.includes('headache') || u.includes('strain')) chips = ['Book an eye test','Do I need glasses?','Eye strain tips'];
+  else if (u.includes('contact') || u.includes('lens')) chips = ['Can I sleep in contacts?','Book a contact lens fitting','Glasses vs contacts'];
+  else if (u.includes('child') || u.includes('kid') || u.includes('student')) chips = ['When should children get eye tests?','Student glasses prices','Book for my child'];
+  else chips = ['Book an eye test','Our services','Contact the clinic'];
+  if (chips.length) appendHTML(`<div class="qr-row">${chips.map(c=>`<button class="qr-chip" onclick="sendQuick('${c}')">${c}</button>`).join('')}</div>`);
+}
+
+// ─── SEND ─────────────────────────────────────────
+async function handleSend() {
+  const el = document.getElementById('chat-input');
+  const text = el.value.trim();
+  if (!text || isBusy) return;
+  el.value = ''; el.style.height = 'auto';
+  await sendMessage(text);
+}
+
+function sendQuick(text) { if (!isBusy) sendMessage(text); }
+
+async function sendMessage(userText) {
+  isBusy = true;
+  document.getElementById('chat-send').disabled = true;
+  addUserBubble(userText);
+  chatHistory.push({ role: 'user', content: userText });
+
+  const emergencyWords = ['sudden vision loss',"can't see",'lost my vision','severe pain','curtain','flashes of light','chemical in my eye','eye injury','can no longer see'];
+  const isEmergency = emergencyWords.some(w => userText.toLowerCase().includes(w));
+
+  showTyping();
+  try {
+    const res = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-20250514',
+        max_tokens: 1000,
+        system: SYSTEM_PROMPT,
+        messages: chatHistory
+      })
+    });
+    const data = await res.json();
+    hideTyping();
+    if (data.content && data.content[0]) {
+      const raw = data.content.map(b => b.text || '').join('');
+      chatHistory.push({ role: 'assistant', content: raw });
+      addBotBubble(fmt(raw), isEmergency);
+      addQR(userText, raw);
+    } else {
+      addBotBubble(`Sorry, I'm having a connection issue. Please call us directly:<br/><strong>📞 ${CLINIC.phone}</strong>`);
+    }
+  } catch {
+    hideTyping();
+    addBotBubble(`⚠️ Connection error. Reach us directly:<br/><strong>📞 ${CLINIC.phone}</strong><br/>📍 ${CLINIC.location}`);
+  }
+  isBusy = false;
+  document.getElementById('chat-send').disabled = false;
+}
+
+function clearChat() {
+  chatHistory = [];
+  injectGreeting();
+}
+
+// ─── INPUT ───────────────────────────────────────
+const chatInput = document.getElementById('chat-input');
+chatInput.addEventListener('input', function() { this.style.height='auto'; this.style.height=Math.min(this.scrollHeight,100)+'px'; });
+chatInput.addEventListener('keydown', function(e) { if(e.key==='Enter'&&!e.shiftKey){ e.preventDefault(); handleSend(); } });
+
+// ─── WEBSITE: NAVBAR ─────────────────────────────
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 60) {
+    navbar.style.background = 'rgba(15,36,66,0.97)';
+    navbar.style.backdropFilter = 'blur(16px)';
+    navbar.style.boxShadow = '0 2px 20px rgba(0,0,0,0.2)';
+    navbar.style.paddingTop = '0.75rem';
+    navbar.style.paddingBottom = '0.75rem';
+  } else {
+    navbar.style.background = 'transparent';
+    navbar.style.backdropFilter = 'none';
+    navbar.style.boxShadow = 'none';
+    navbar.style.paddingTop = '1rem';
+    navbar.style.paddingBottom = '1rem';
+  }
+});
+
+// ─── WEBSITE: MOBILE MENU ────────────────────────
+const menuBtn = document.getElementById('menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+const iconOpen = document.getElementById('icon-open');
+const iconClose = document.getElementById('icon-close');
+let menuOpen = false;
+menuBtn.addEventListener('click', () => {
+  menuOpen = !menuOpen;
+  if (menuOpen) { mobileMenu.style.maxHeight='500px'; mobileMenu.style.opacity='1'; iconOpen.classList.add('hidden'); iconClose.classList.remove('hidden'); }
+  else          { mobileMenu.style.maxHeight='0'; mobileMenu.style.opacity='0'; iconOpen.classList.remove('hidden'); iconClose.classList.add('hidden'); }
+});
+document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => {
+  menuOpen = false; mobileMenu.style.maxHeight='0'; mobileMenu.style.opacity='0';
+  iconOpen.classList.remove('hidden'); iconClose.classList.add('hidden');
+}));
+
+// ─── WEBSITE: SCROLL REVEAL ──────────────────────
+const revealEls = document.querySelectorAll('.reveal');
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), entry.target.dataset.delay || 0);
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.grid').forEach(grid => {
+  grid.querySelectorAll('.reveal').forEach((el, i) => { el.dataset.delay = i * 80; });
+});
+revealEls.forEach(el => revealObserver.observe(el));
+
+// ─── WEBSITE: NAV HIGHLIGHT ──────────────────────
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-link');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 120) current = s.getAttribute('id'); });
+  navLinks.forEach(l => { l.style.color = l.getAttribute('href') === `#${current}` ? '#5eead4' : 'white'; });
+});
+
+// ─── INIT ─────────────────────────────────────────
+injectGreeting();
+</script>
+</body>
+</html>
